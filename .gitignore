@@ -1,0 +1,27 @@
+# Dependências
+node_modules/
+
+# Sessão e cache do WhatsApp
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Logs
+logs/
+*.log
+
+# Arquivos do Windows
+desktop.ini
+Thumbs.db
+
+# Arquivos temporários
+pasted_content.txt
+*.tmp
+
+# Backups e pastas antigas
+BackupDOWNGRADE/
+old/
+Nova pasta/
+
+# Cópia de arquivos
+*- Copia.*
+*- Copy.*

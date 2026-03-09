@@ -1,0 +1,51 @@
+{
+  "_instrucoes": "Edite os textos abaixo sem modificar as chaves. Use \\n para quebra de linha e *texto* para negrito no WhatsApp.",
+
+  "saudacao_menu": "👋 {saudacao}! Bem-vindo à *Loja Plenus* 🅿️🧡.\n\nDigite o número-chave para informações rápidas:\n\n1• *Fardamento*\n2• *Horário de Funcionamento*\n3• *Formas de Pagamento*\n4• *Lista de Materiais*\n\nOu digite *Falar com atendente* para aguardar um atendimento humano.",
+
+  "fora_semana": "🗓️ *Aviso de Atendimento:*\n\nOlá! Informamos que não há atendimento aos finais de semana (sábados e domingos). Por favor, entre em contato novamente a partir de segunda-feira às 08:00. Agradecemos a compreensão!",
+
+  "fora_horario": "🌙 *Atendimento Encerrado:*\n\nOlá! Nosso horário de atendimento é de segunda a sexta, das *08:00 às 18:00*. No momento estamos ausentes, mas você pode deixar sua mensagem e responderemos assim que possível no próximo período útil!",
+
+  "bot_pausado": "⏳ *O assistente virtual foi pausado.* Um atendente humano assumirá a conversa em breve.\n\nPara reativar o bot, digite *#voltar*.",
+
+  "bot_reativado": "✅ *O assistente virtual foi reativado.*",
+
+  "fallback": "🤔 Não entendi sua mensagem.\n\nDigite *Menu* para ver as opções disponíveis ou *Falar com atendente* para falar com alguém da equipe.",
+
+  "submenu_materiais": "📚 *Lista de Materiais — Segmento*\n\nDigite o número do segmento desejado:\n\n1• *Infantil*\n2• *Ensino Fundamental I*\n3• *Ensino Fundamental II*\n4• *Ensino Médio*\n\n---\nDigite *Menu* para voltar ao início.",
+
+  "submenu_series_infantil": "🧸 *Infantil — Selecione a série:*\n\n1• Maternal I\n2• Maternal II\n3• Pré I\n4• Pré II\n\n---\nDigite *Menu* para voltar ao início.",
+
+  "submenu_series_fund1": "✏️ *Ensino Fundamental I — Selecione a série:*\n\n1• 1º ano\n2• 2º ano\n3• 3º ano\n4• 4º ano\n5• 5º ano\n\n---\nDigite *Menu* para voltar ao início.",
+
+  "submenu_series_fund2": "📐 *Ensino Fundamental II — Selecione a série:*\n\n1• 6º ano\n2• 7º ano\n3• 8º ano\n4• 9º ano\n\n---\nDigite *Menu* para voltar ao início.",
+
+  "submenu_series_medio": "🎓 *Ensino Médio — Selecione a série:*\n\n1• 1ª série\n2• 2ª série\n3• 3ª série\n\n---\nDigite *Menu* para voltar ao início.",
+
+  "opcoes": {
+    "fardamento": "👕 *Fardamento:*\n\nPara mais informações, informe:\n\n*Nome do Aluno:*\n*Série:*\n\n---\nDigite *Menu* para voltar ao início.",
+    "horario": "🕒 *Horário de Funcionamento:*\n\n📅 Segunda a Sexta: *07:00 às 12:00* e *14:00 às 18:00*, \n Sábado: *08:00 às 12:00*.\n🚫 Domingos e Feriados: *Fechado*\n\n---\nDigite *Menu* para voltar ao início.",
+    "pagamento": "💳 *Formas de Pagamento:*\n\n Pix, cartões de crédito e débito, dinheiro.\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "infantil_maternal1": "🧸 *Lista de Materiais — Maternal I:*\n\n📦 *Sistema SAS*\n📦 *Sistema Edify*\n📦 *Agenda*\n\n---\nDigite *Menu* para voltar ao início.",
+    "infantil_maternal2": "🧸 *Lista de Materiais — Maternal II:*\n\n📦 *Sistema SAS*\n📦 *Sistema Edify*\n📦 *Agenda*\n\n---\nDigite *Menu* para voltar ao início.",
+    "infantil_pre1":      "🧸 *Lista de Materiais — Pré I:*\n\n📦 *Sistema SAS*\n📦 *Sistema Edify*\n📦 *Agenda*\n\n---\nDigite *Menu* para voltar ao início.",
+    "infantil_pre2":      "🧸 *Lista de Materiais — Pré II:*\n\n📦 *Sistema SAS*\n📦 *Caligrafia - Essa mãozinha vai longe*\n📦 *Sistema Edify*\n📦 *Agenda*\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "fund1_ano1": "✏️ *Lista de Materiais — 1º ano (Fund. I):*\n\n📦 *Sistema SAS*\n📦 *Sistema Edify*\n📦 *Agenda*\n\n📚 *Livros*\n• A Terra do Lá\n• A Bola do Vizinho\n• Sabido e Danado\n• Pé e o Vasto Mundo\n\n---\nDigite *Menu* para voltar ao início.",
+    "fund1_ano2": "✏️ *Lista de Materiais — 2º ano (Fund. I):*\n\n📦 *Sistema SAS*\n📦 *Sistema Edify*\n📦 *Agenda*\n\n📚 *Livros*\n• Poeminhas Sensacionais\n• A Semana dos Monstros\n• Coleção de Bichos\n• A Vaca Fotógrafa\n• Orbitar\n• O Quarto Pato\n\n---\nDigite *Menu* para voltar ao início.",
+    "fund1_ano3": "✏️ *Lista de Materiais — 3º ano (Fund. I):*\n\n📦 *Sistema SAS*\n📦 *Sistema Edify*\n📦 *Agenda*\n\n📚 *Livros*\n• O Que o Trem Tem?\n• Só de Brincadeira\n• Ungalli\n• Aniversário Todos os Dias\n• Animais\n• Telefante Sem Fio\n• Vovô é um Cometa\n• Papel Roxo da Maçã\n\n---\nDigite *Menu* para voltar ao início.",
+    "fund1_ano4": "✏️ *Lista de Materiais — 4º ano (Fund. I):*\n\n📦 *Sistema SAS*\n📦 *Sistema Edify*\n📦 *Agenda*\n\n📚 *Livros*\n• Embola, Enrola e Rola\n• Bichos da Noite\n• Desaforismos\n• Haicais Visuais\n• A Torta de Fadas\n• O Menino que Queria ser Árvore\n• Flávia-Flávia: a Professora ao Contrário\n• Era Lobisomem Mesmo!\n\n---\nDigite *Menu* para voltar ao início.",
+    "fund1_ano5": "✏️ *Lista de Materiais — 5º ano (Fund. I):*\n\n📦 *Sistema SAS*\n📦 *Sistema Edify*\n📦 *Agenda*\n📦 *Zoom*\n\n📚 *Livros*\n• Penas pro Ar\n• O Maior Azar do Mundo\n• Viagem ao Outro Lado do Mundo\n• A Flor do Mato\n• Caraminholas de Barrigapé\n• Rosi no Trem Fantasma\n• A Mais Bela História de Todos os Tempos\n• A Origem\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "fund2_ano6": "📐 *Lista de Materiais — 6º ano (Fund. II):*\n\n📦 *Sistema SAS*\n📦 *Sistema Edify*\n📦 *Zoom*\n📦 *Árvore-Plataforma de livros paradidáticos digitais(Anual)*\n\n---\nDigite *Menu* para voltar ao início.",
+    "fund2_ano7": "📐 *Lista de Materiais — 7º ano (Fund. II):*\n\n📦 *Sistema SAS*\n📦 *Sistema Edify*\n📦 *Zoom*\n📦 *Árvore-Plataforma de livros paradidáticos digitais(Anual)*\n\n---\nDigite *Menu* para voltar ao início.",
+    "fund2_ano8": "📐 *Lista de Materiais — 8º ano (Fund. II):*\n\n📦 *Sistema SAS*\n📦 *Zoom*\n📦 *Árvore-Plataforma de livros paradidáticos digitais(Anual)*\n\n---\nDigite *Menu* para voltar ao início.",
+    "fund2_ano9": "📐 *Lista de Materiais — 9º ano (Fund. II):*\n\n📦 *Sistema SAS*\n📦 *Zoom*\n📦 *Árvore-Plataforma de livros paradidáticos digitais(Anual)*\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "medio_serie1": "🎓 *Lista de Materiais — 1ª série (Ensino Médio):*\n\n📦 *Sistema SAS*\n📦 *Árvore-Plataforma de livros paradidáticos digitais(Anual)*\n\n---\nDigite *Menu* para voltar ao início.",
+    "medio_serie2": "🎓 *Lista de Materiais — 2ª série (Ensino Médio):*\n\n📦 *Sistema SAS*\n📦 *Árvore-Plataforma de livros paradidáticos digitais(Anual)*\n\n---\nDigite *Menu* para voltar ao início.",
+    "medio_serie3": "🎓 *Lista de Materiais — 3ª série (Ensino Médio):*\n\n📦 *Sistema SAS*\n📦 *Encarte - Artes*\n📦 *Encarte - Sociologia/Filosofia*\n\n---\nDigite *Menu* para voltar ao início."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "whatsapp-chatbot",
+  "version": "1.0.0",
+  "description": "Um chatbot simples para WhatsApp com mensagens automáticas customizáveis.",
+  "main": "chatbot.js",
+  "scripts": {
+    "start": "node chatbot.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "chatbot",
+    "bot",
+    "whatsapp-web.js"
+  ],
+  "author": "Manus AI",
+  "license": "MIT",
+  "dependencies": {
+    "install": "^0.13.0",
+    "npm": "^11.9.0",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.6"
+  },
+  "type": "commonjs"
+}

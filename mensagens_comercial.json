@@ -1,0 +1,29 @@
+{
+  "_instrucoes": "Edite os textos abaixo sem modificar as chaves. Use \\n para quebra de linha e *texto* para negrito no WhatsApp.",
+
+  "saudacao_menu": "👋 {saudacao}! Bem-vindo ao *Plenus* 🅿️🧡.\n\nDigite o número-chave para informações rápidas:\n\n1• *Matrícula*\n2• *Horário*\n3• *Coordenações*\n4• *Financeiro*\n5• *Loja*\n6• *Valores*\n\nOu digite *Falar com atendente* para aguardar um atendimento humano.",
+
+  "fora_semana": "🗓️ *Aviso de Atendimento:*\n\nOlá! Informamos que não há atendimento aos finais de semana (sábados e domingos). Por favor, entre em contato novamente a partir de segunda-feira às 08:00. Agradecemos a compreensão!",
+
+  "fora_horario": "🌙 *Atendimento Encerrado:*\n\nOlá! Nosso horário de atendimento é de segunda a sexta, das *08:00 às 18:00*. No momento estamos ausentes, mas você pode deixar sua mensagem e responderemos assim que possível no próximo período útil!",
+
+  "bot_pausado": "⏳ *O assistente virtual foi pausado.* Um coordenador humano assumirá a conversa em breve.\n\nPara reativar o bot, digite *#voltar*.",
+
+  "bot_reativado": "✅ *O assistente virtual foi reativado.*",
+
+  "fallback": "🤔 Não entendi sua mensagem.\n\nDigite *Menu* para ver as opções disponíveis ou *Falar com atendente* para falar com alguém da equipe.",
+
+  "opcoes": {
+    "matricula": "📝 *Informações sobre Matrículas:*\n\nAs matrículas estão abertas! Documentos: RG/CPF, Comprovante de Residência e Histórico Escolar.\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "horario": "🕒 *Horários:*\n- Funcionamento: 08:00 às 18:00, para mais detalhes sobre o horário do aluno, *acesse*:\n➡️  *https://plenuspetrolina.com.br/nucleos-de-ensino/* e selecione o *segmento desejado*.\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "coordenacoes": "🤝 *Coordenações:*\n\nPara falar com a Coordenação do:\n\n*Infantil*: \n📲 87 99109-9309\n*Ensino Fundamental I*: \n📲 87 98132-8129\n*Ensino Fundamental II*: \n📲 87 98802-9717\n*Ensino Médio*: \n📲 87 99109-5926\n*Pré Vestibular*: \n📲 87 98811-8077\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "financeiro": "💳 *Financeiro:*\n\nPara falar com o setor Financeiro, entre em contato pelo Whatsapp: \n📲 87 98838-0835\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "loja": "👕 *Loja:*\n\nPara falar sobre Fardamento e Livros, entre em contato pelo número: \n📲 87 99109-2439\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "valores": "💰 *Valores e Investimento:*\n\nNossos valores variam de acordo com o turno escolhido, o número de filhos e os convênios. Recomendamos verificar, pessoalmente, com o setor comercial para obter informações mais detalhadas e personalizadas sobre os valores.\n\nDeseja marcar um horário? 🕰️\n\nSe sim, digite abaixo o seu *Nome* e *Horário* desejado para o atendimento presencial.\n\n---\nDigite *Menu* para voltar ao início."
+  }
+}
