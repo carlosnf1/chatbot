@@ -1,0 +1,51 @@
+{
+  "_instrucoes": "Edite os textos abaixo sem modificar as chaves. Use \\n para quebra de linha e *texto* para negrito no WhatsApp.",
+
+  "saudacao_menu": "👋 {saudacao}! Bem-vindo ao *Pré Vestibular Plenus* 🅿️🧡.\n\nDigite o número do curso desejado:\n\n1• *SSA 1*\n2• *SSA 2*\n3• *Pré Vestibular*\n\nOu digite *Falar com atendente* para aguardar um atendimento humano.",
+
+  "fora_semana": "🗓️ *Aviso de Atendimento:*\n\nOlá! Informamos que não há atendimento aos finais de semana (sábados e domingos). Por favor, entre em contato novamente a partir de segunda-feira às 08:00. Agradecemos a compreensão!",
+
+  "fora_horario": "🌙 *Atendimento Encerrado:*\n\nOlá! Nosso horário de atendimento é de segunda a sexta, das *08:00 às 18:00*. No momento estamos ausentes, mas você pode deixar sua mensagem e responderemos assim que possível no próximo período útil!",
+
+  "bot_pausado": "⏳ *O assistente virtual foi pausado.* Um atendente humano assumirá a conversa em breve.\n\nPara reativar o bot, digite *#voltar*.",
+
+  "bot_reativado": "✅ *O assistente virtual foi reativado.*",
+
+  "fallback": "🤔 Não entendi sua mensagem.\n\nDigite *Menu* para ver as opções disponíveis ou *Falar com atendente* para falar com alguém da equipe.",
+
+  "opcoes": {
+
+    "menu_ssa1": "📚 *SSA 1 — O que você deseja saber?*\n\n1• *Horários*\n2• *Dias de Aula*\n3• *Professores*\n4• *Valores*\n5• *Matrícula*\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "menu_ssa2": "📚 *SSA 2 — O que você deseja saber?*\n\n1• *Horários*\n2• *Dias de Aula*\n3• *Professores*\n4• *Valores*\n5• *Matrícula*\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "menu_prev": "🎓 *Pré Vestibular — O que você deseja saber?*\n\n1• *Horários*\n2• *Dias de Aula*\n3• *Professores*\n4• *Valores*\n5• *Matrícula*\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "ssa1_horarios": "🕒 *SSA 1 — Horários:*\n\n🌙 *19:00 às 21:55h*\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "ssa1_dias": "📅 *SSA 1 — Dias de Aula:*\n\n*Segundas e Quintas-feiras*\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "ssa1_professores": "👨‍🏫 *SSA 1 — Professores:*\n\n📖 *Linguagens:*\nVitor Castro, Marcos de Sá e Pedro Salinas\n\n🌍 *Humanas:*\nEveraldo Libório, Gesner Santana e Alfredo Andrade\n\n🔬 *Ciências da Natureza:*\nRicardo Júnior, Silvio Alan e Velasco\n\n📐 *Matemática:*\nCamila\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "ssa1_valores": "💰 *SSA 1 — Valores:*\n\n👤 *Alunos Externos:*\nR$ 4.330,00 — 9x no carnê ou 10x no cartão\n\n🅿️ *Alunos Plenus:*\nR$ 3.550,00 — 9x no carnê ou 10x no cartão\n\n👕 *Fardamento:* R$ 66,00\n📘 *Módulo:* R$ 510,00\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "ssa2_horarios": "🕒 *SSA 2 — Horários:*\n\n🌙 *19:00 às 21:55h*\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "ssa2_dias": "📅 *SSA 2 — Dias de Aula:*\n\n*Segundas e Quintas-feiras*\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "ssa2_professores": "👨‍🏫 *SSA 2 — Professores:*\n\n📖 *Linguagens:*\nVitor Castro, Marcos de Sá e Pedro Salinas\n\n🌍 *Humanas:*\nEveraldo Libório, Gesner Santana e Alfredo Andrade\n\n🔬 *Ciências da Natureza:*\nRicardo Júnior, Silvio Alan e Velasco\n\n📐 *Matemática:*\nCamila\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "ssa2_valores": "💰 *SSA 2 — Valores:*\n\n👤 *Alunos Externos:*\nR$ 4.330,00 — 9x no carnê ou 10x no cartão\n\n🅿️ *Alunos Plenus:*\nR$ 3.550,00 — 9x no carnê ou 10x no cartão\n\n👕 *Fardamento:* R$ 66,00\n📘 *Módulo:* R$ 510,00\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "prev_horarios": "🕒 *Pré Vestibular — Horários:*\n\n☀️ *Manhã:* 08:00 às 12:50\n🌤️ *Contraturno:* 14:15 às 17:15\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "prev_dias": "📅 *Pré Vestibular — Dias de Aula:*\n\n☀️ *Manhã:* Segunda a Sexta\n🌤️ *Contraturno:* Terça e Quinta à tarde\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "prev_professores": "👨‍🏫 *Pré Vestibular — Professores:*\n\n📖 *Linguagens:*\nDiego Alcântara, Nilson Alves e Vitor Castro\n\n🌍 *Humanas:*\nEveraldo Libório, Gesner Santana, Ronaldo Oliveira e Elves Alves\n\n🔬 *Ciências da Natureza:*\nAdauto Neto, Diego Rocha, Pedro Mirandiba, Silvio Alan, Izabel Araújo, Carlos Alberto, Ronielly Santana, Nilvado Moreira e Velasco\n\n📐 *Matemática:*\nTonny Santos e Camila Paiva\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "prev_valores": "💰 *Pré Vestibular — Valores:*\n\n📋 *Anuidade:*\nR$ 12.440,00 — 7x no carnê ou 12x no cartão\n\n👕 *Fardamento:* R$ 132,00\n📘 *Módulos:* R$ 2.006,00 — 10x no cartão\n\n---\nDigite *Menu* para voltar ao início.",
+
+    "matricula": "📝 *Matrícula:*\n\nPara realizar sua matrícula, aguarde o atendimento de um de nossos atendentes. Em breve entraremos em contato! 🧡"
+
+  }
+}

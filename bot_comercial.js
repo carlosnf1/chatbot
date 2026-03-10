@@ -33,6 +33,7 @@ const mensagensCustomizadas = [
     { gatilho: /^(4|financeiro|pagamento|mensalidade|boleto)$/i, chave: "financeiro"   },
     { gatilho: /^(5|loja|fardamento|livros|livro)$/i,            chave: "loja"         },
     { gatilho: /^(6|valor|valores|preços|preco|precos)$/i,       chave: "valores"      },
+    { gatilho: /^(7|secretaria|academico)$/i,                    chave: "secretaria"   },
 ];
 
 // Lista de respostas do bot para detectar intervenção humana
@@ -94,7 +95,7 @@ client.on("message", async (msg) => {
         const chat          = await msg.getChat();
         const textoRecebido = msg.body ? msg.body.trim().toLowerCase() : "";
 
-        const simularDigitando = async (tempo = 1000) => {
+        const simularDigitando = async (tempo = 500) => {
             await chat.sendStateTyping();
             await delay(tempo);
         };
@@ -105,14 +106,14 @@ client.on("message", async (msg) => {
         const horaAtual = dataAtual.getHours();
 
         if (diaSemana === 0 || diaSemana === 6) {
-            await simularDigitando(2000);
+            await simularDigitando(1000);
             await client.sendMessage(msg.from, MSG.fora_semana);
             return;
         }
 
         // ── 2. VERIFICAÇÃO DE HORÁRIO COMERCIAL (08:00 às 18:00) ─────────────────────
         if (horaAtual < 8 || horaAtual >= 18) {
-            await simularDigitando(2000);
+            await simularDigitando(1000);
             await client.sendMessage(msg.from, MSG.fora_horario);
             return;
         }
@@ -151,7 +152,48 @@ client.on("message", async (msg) => {
             return;
         }
 
-        // ── 6. RESPOSTAS CUSTOMIZADAS (OPÇÕES 1–6) ───────────────────────────────────
+        // ── 6. SUBMENUS DE MATRÍCULA (controle de estado) ────────────────────────────
+        const estado = estadoUsuario.get(msg.from);
+
+        if (estado === "matricula_tipo") {
+            if (textoRecebido === "1" || /veterano/i.test(textoRecebido)) {
+                estadoUsuario.delete(msg.from);
+                await simularDigitando(1000);
+                await client.sendMessage(msg.from, MSG.opcoes.matricula_veterano);
+                return;
+            }
+            if (textoRecebido === "2" || /novato/i.test(textoRecebido)) {
+                estadoUsuario.set(msg.from, "matricula_novato");
+                await simularDigitando(1000);
+                await client.sendMessage(msg.from, MSG.opcoes.matricula_novato_submenu);
+                return;
+            }
+            // entrada inválida: reapresenta o submenu
+            await simularDigitando(800);
+            await client.sendMessage(msg.from, MSG.opcoes.matricula_submenu);
+            return;
+        }
+
+        if (estado === "matricula_novato") {
+            if (textoRecebido === "1") {
+                estadoUsuario.delete(msg.from);
+                await simularDigitando(1000);
+                await client.sendMessage(msg.from, MSG.opcoes.matricula_novato_infantil);
+                return;
+            }
+            if (textoRecebido === "2") {
+                estadoUsuario.delete(msg.from);
+                await simularDigitando(1000);
+                await client.sendMessage(msg.from, MSG.opcoes.matricula_novato_admissao);
+                return;
+            }
+            // entrada inválida: reapresenta o submenu
+            await simularDigitando(800);
+            await client.sendMessage(msg.from, MSG.opcoes.matricula_novato_submenu);
+            return;
+        }
+
+        // ── 7. RESPOSTAS CUSTOMIZADAS (OPÇÕES 1–7) ───────────────────────────────────
         for (const item of mensagensCustomizadas) {
             const match = item.gatilho instanceof RegExp
                 ? item.gatilho.test(textoRecebido)
@@ -159,12 +201,17 @@ client.on("message", async (msg) => {
 
             if (match) {
                 await simularDigitando(1000);
-                await client.sendMessage(msg.from, MSG.opcoes[item.chave]);
+                if (item.chave === "matricula") {
+                    estadoUsuario.set(msg.from, "matricula_tipo");
+                    await client.sendMessage(msg.from, MSG.opcoes.matricula_submenu);
+                } else {
+                    await client.sendMessage(msg.from, MSG.opcoes[item.chave]);
+                }
                 return;
             }
         }
 
-        // ── 7. [2] FALLBACK — mensagem não reconhecida ────────────────────────────────
+        // ── 8. FALLBACK — mensagem não reconhecida ────────────────────────────────────
         await simularDigitando(800);
         await client.sendMessage(msg.from, MSG.fallback);
 
