@@ -21,6 +21,7 @@ const SETOR          = "LOJA";
 const chatsPausados  = new Map();
 const estadoUsuario  = new Map();
 const TEMPO_PAUSA_MS = 60 * 60 * 1000;
+let   botAtivo       = true; // #desativar / #ativar
 
 // Opções do menu principal (apenas acionadas quando NÃO há submenu ativo)
 const mensagensCustomizadas = [
@@ -124,7 +125,14 @@ const delay = (ms) => new Promise((res) => setTimeout(res, ms));
 
 client.on("message", async (msg) => {
     try {
-        if (!msg.from || msg.from.endsWith("@g.us")) return;
+        // Ignora grupos, status e canais
+        if (!msg.from)                        return;
+        if (msg.from === "status@broadcast")  return;
+        if (msg.from.endsWith("@g.us"))        return;
+        if (msg.from.endsWith("@newsletter"))  return;
+
+        // Bot globalmente desativado
+        if (!botAtivo) return;
 
         const chat          = await msg.getChat();
         const textoRecebido = msg.body ? msg.body.trim().toLowerCase() : "";
@@ -167,7 +175,7 @@ client.on("message", async (msg) => {
         }
 
         // ── 4. ATENDIMENTO HUMANO ─────────────────────────────────────────────────────
-        if (textoRecebido === "falar com atendente") {
+        if (/falar\s+com\s+(um\s+)?atendente/i.test(textoRecebido)) {
             chatsPausados.set(msg.from, Date.now() + TEMPO_PAUSA_MS);
             await chat.sendMessage(MSG.bot_pausado);
             return;
@@ -258,6 +266,27 @@ client.on("message", async (msg) => {
 const emojisBot = ["👋", "👕", "🕒", "💳", "📚", "🧸", "✏️", "📐", "🎓", "⏳", "🗓️", "✅", "🌙", "🤔"];
 
 client.on("message_create", async (msg) => {
+    // Ignora status, grupos e canais
+    if (!msg.to)                          return;
+    if (msg.to === "status@broadcast")    return;
+    if (msg.to.endsWith("@g.us"))         return;
+    if (msg.to.endsWith("@newsletter"))   return;
+
+    // Comandos de controle global do bot
+    if (msg.fromMe) {
+        const cmd = msg.body ? msg.body.trim().toLowerCase() : "";
+        if (cmd === "#desativar") {
+            botAtivo = false;
+            console.log(`🔴 Bot [${SETOR}] DESATIVADO via comando.`);
+            return;
+        }
+        if (cmd === "#ativar") {
+            botAtivo = true;
+            console.log(`🟢 Bot [${SETOR}] ATIVADO via comando.`);
+            return;
+        }
+    }
+
     const isBotMessage = respostasDoBot.includes(msg.body)
         || emojisBot.some(emoji => msg.body.startsWith(emoji));
 

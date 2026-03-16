@@ -138,7 +138,7 @@
   /* CARDS DE BOTS */
   .bots-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 16px;
     margin-bottom: 32px;
   }
@@ -147,198 +147,171 @@
     border-radius: 10px;
     padding: 20px 16px;
     text-align: center;
-    position: relative;
     transition: border-color 0.2s;
   }
   .bot-card:hover { border-color: #ffa500; }
-  .bot-card .icon {
-    font-size: 28px;
-    margin-bottom: 10px;
-    display: block;
-  }
-  .bot-card h4 {
-    font-size: 13px;
-    font-weight: 700;
-    color: #0f3460;
-    margin-bottom: 4px;
-  }
-  .bot-card .session {
-    font-size: 10px;
-    background: #f0f4ff;
-    color: #3a6bc7;
-    padding: 2px 8px;
-    border-radius: 10px;
-    display: inline-block;
-    margin-bottom: 8px;
-    font-family: monospace;
-  }
-  .bot-card p {
-    font-size: 11px;
-    color: #777;
-    margin: 0;
-  }
+  .bot-card .emoji { font-size: 28px; margin-bottom: 10px; }
+  .bot-card .name { font-weight: 700; font-size: 14px; color: #0f3460; }
+  .bot-card .file { font-size: 11px; color: #999; margin-top: 4px; font-family: monospace; }
+  .bot-card .desc { font-size: 12px; color: #555; margin-top: 8px; }
 
-  /* INFO BOX */
-  .info-box {
-    border-radius: 8px;
-    padding: 16px 18px;
-    margin-bottom: 16px;
-    display: flex;
-    gap: 12px;
-    align-items: flex-start;
-  }
-  .info-box.blue  { background: #f0f4ff; border-left: 4px solid #3a6bc7; }
-  .info-box.orange{ background: #fff8ee; border-left: 4px solid #ffa500; }
-  .info-box.green { background: #f0faf5; border-left: 4px solid #27ae60; }
-  .info-box.red   { background: #fff2f2; border-left: 4px solid #e74c3c; }
-  .info-box .icon-box { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
-  .info-box .text strong { display: block; font-size: 13px; color: #1a1a2e; margin-bottom: 4px; }
-  .info-box .text span   { font-size: 12px; color: #555; }
-
-  /* CODE */
-  pre, code {
-    font-family: 'Consolas', 'Courier New', monospace;
-    font-size: 12px;
-  }
+  /* PRE / CODE */
   pre {
     background: #1a1a2e;
-    color: #e2e8f0;
-    padding: 16px 18px;
+    color: #e8e8e8;
+    padding: 20px 24px;
     border-radius: 8px;
+    font-size: 12px;
+    font-family: 'Courier New', monospace;
     overflow-x: auto;
-    margin: 12px 0 16px;
+    margin: 12px 0 20px;
     line-height: 1.7;
   }
-  pre .comment { color: #6b7db3; }
-  pre .cmd     { color: #ffa500; }
-  pre .str     { color: #68d391; }
+  pre .comment { color: #6a9955; }
+  pre .cmd { color: #4fc1ff; }
+  pre .str { color: #ce9178; }
+  pre .key { color: #ffa500; }
   code {
-    background: #f0f4ff;
-    color: #3a6bc7;
+    background: #f0f0f0;
     padding: 2px 6px;
     border-radius: 4px;
-    font-size: 12px;
+    font-size: 11.5px;
+    font-family: 'Courier New', monospace;
+    color: #c0392b;
   }
 
-  /* TABLES */
+  /* TABLE */
   table {
     width: 100%;
     border-collapse: collapse;
     margin: 12px 0 20px;
-    font-size: 12px;
+    font-size: 12.5px;
   }
-  thead tr { background: #0f3460; color: #fff; }
-  thead th {
-    padding: 10px 14px;
-    text-align: left;
+  th {
+    background: #0f3460;
+    color: #fff;
     font-weight: 600;
+    text-align: left;
+    padding: 10px 14px;
     font-size: 11px;
     letter-spacing: 0.5px;
   }
-  tbody tr:nth-child(even) { background: #f8f9ff; }
-  tbody tr:hover           { background: #fff3e0; }
-  tbody td {
+  td {
     padding: 9px 14px;
-    border-bottom: 1px solid #ebebeb;
+    border-bottom: 1px solid #f0f0f0;
     color: #333;
     vertical-align: top;
   }
-  td code { font-size: 11px; }
+  tr:hover td { background: #fafafa; }
 
-  /* FLOW DIAGRAM */
-  .flow {
+  /* INFO BOXES */
+  .info-box {
     display: flex;
-    flex-direction: column;
-    gap: 0;
-    margin: 16px 0;
-  }
-  .flow-step {
-    display: flex;
-    align-items: flex-start;
     gap: 14px;
+    align-items: flex-start;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin: 14px 0;
+    font-size: 12.5px;
   }
-  .flow-line {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    flex-shrink: 0;
-  }
+  .info-box .icon-box { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+  .info-box .text strong { display: block; font-weight: 600; margin-bottom: 3px; }
+  .info-box .text span { color: #555; }
+  .info-box.orange { background: #fff8ec; border-left: 4px solid #ffa500; }
+  .info-box.blue   { background: #eef4ff; border-left: 4px solid #3b82f6; }
+  .info-box.green  { background: #f0faf4; border-left: 4px solid #22c55e; }
+  .info-box.red    { background: #fff0f0; border-left: 4px solid #ef4444; }
+
+  /* FLOW */
+  .flow { margin: 16px 0 24px; }
+  .flow-step { display: flex; gap: 16px; margin-bottom: 12px; }
+  .flow-line { display: flex; flex-direction: column; align-items: center; flex-shrink: 0; }
   .flow-dot {
     width: 28px; height: 28px;
-    border-radius: 50%;
     background: #0f3460;
     color: #fff;
-    font-size: 11px;
-    font-weight: 700;
+    border-radius: 50%;
     display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 12px;
     flex-shrink: 0;
   }
   .flow-dot.orange { background: #ffa500; }
-  .flow-dot.green  { background: #27ae60; }
-  .flow-connector {
-    width: 2px;
-    height: 24px;
-    background: #ddd;
-    margin: 2px 0;
-  }
-  .flow-body {
-    padding-bottom: 20px;
-    padding-top: 3px;
-  }
-  .flow-body strong { font-size: 13px; color: #0f3460; }
-  .flow-body p { font-size: 12px; color: #666; margin: 3px 0 0; }
+  .flow-dot.green  { background: #22c55e; }
+  .flow-connector { width: 2px; flex: 1; background: #e0e0e0; margin: 4px 0; min-height: 16px; }
+  .flow-body { padding-top: 4px; }
+  .flow-body strong { display: block; font-size: 13px; font-weight: 600; color: #0f3460; margin-bottom: 3px; }
+  .flow-body p { margin: 0; font-size: 12px; color: #555; }
 
   /* MENU TREE */
   .menu-tree {
-    background: #f8f9ff;
-    border: 1px solid #e0e4f0;
+    background: #f8f9fb;
+    border: 1px solid #e8e8e8;
     border-radius: 8px;
-    padding: 16px 18px;
-    font-family: monospace;
-    font-size: 12px;
-    line-height: 1.9;
-    color: #333;
+    padding: 16px 20px;
+    margin: 12px 0 20px;
+    font-size: 12.5px;
+    line-height: 2;
   }
-  .menu-tree .root { font-weight: 700; color: #0f3460; font-size: 13px; }
-  .menu-tree .lvl1 { padding-left: 20px; color: #16213e; }
-  .menu-tree .lvl2 { padding-left: 40px; color: #555; }
-  .menu-tree .key  { color: #ffa500; font-weight: 700; }
-  .menu-tree .desc { color: #888; font-style: italic; }
-
-  /* STATUS BADGE */
-  .badge {
+  .menu-tree .root { font-weight: 700; font-size: 13px; color: #0f3460; margin-bottom: 4px; }
+  .menu-tree .lvl1 { padding-left: 20px; color: #333; }
+  .menu-tree .lvl2 { padding-left: 44px; color: #555; }
+  .menu-tree .lvl3 { padding-left: 68px; color: #777; }
+  .menu-tree .key {
     display: inline-block;
-    padding: 2px 10px;
-    border-radius: 12px;
-    font-size: 11px;
-    font-weight: 600;
+    background: #0f3460;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 4px;
+    margin-right: 6px;
+    min-width: 18px;
+    text-align: center;
   }
-  .badge.green  { background: #eafaf1; color: #27ae60; }
-  .badge.blue   { background: #f0f4ff; color: #3a6bc7; }
-  .badge.orange { background: #fff8ee; color: #e67e22; }
-  .badge.red    { background: #fff2f2; color: #e74c3c; }
+  .menu-tree .key.orange { background: #ffa500; }
+  .menu-tree .desc { color: #888; font-size: 11.5px; }
 
   /* DIVIDER */
-  .divider {
-    height: 1px;
-    background: linear-gradient(to right, #ffa500, transparent);
-    margin: 36px 0;
-  }
+  .divider { border: none; border-top: 1px solid #f0f0f0; margin: 0 0 48px; }
 
   /* FOOTER */
   .footer {
     background: #1a1a2e;
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.5);
     text-align: center;
-    padding: 18px;
+    padding: 20px;
     font-size: 11px;
+    letter-spacing: 0.5px;
   }
-  .footer strong { color: rgba(255,255,255,0.7); }
+
+  /* BADGE NOVO */
+  .badge-new {
+    display: inline-block;
+    background: #22c55e;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 6px;
+    vertical-align: middle;
+    letter-spacing: 0.5px;
+  }
+  .badge-v2 {
+    display: inline-block;
+    background: #ffa500;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }
 
   @media print {
     body { background: #fff; }
     .page { box-shadow: none; margin: 0; border-radius: 0; }
-    pre { background: #f5f5f5 !important; color: #333 !important; }
   }
 </style>
 </head>
@@ -347,54 +320,63 @@
 
   <!-- CAPA -->
   <div class="cover">
-    <div class="cover-badge">Documentação Técnica</div>
-    <h1>Chatbots WhatsApp<br><span>Plenus 🅿️🧡</span></h1>
-    <div class="cover-sub">Manual de Operação e Referência Técnica</div>
+    <div class="cover-badge">Uso Interno · Plenus</div>
+    <h1>Documentação de Operação<br><span>Chatbots WhatsApp</span></h1>
+    <p class="cover-sub">Guia completo de configuração, operação e manutenção dos bots automatizados de atendimento.</p>
     <div class="cover-meta">
-      <div class="cover-meta-item"><label>Versão</label><span>1.0</span></div>
-      <div class="cover-meta-item"><label>Bots Ativos</label><span>2 de 3 (Secretaria + Loja)</span></div>
-      <div class="cover-meta-item"><label>Plataforma</label><span>WhatsApp Web · Node.js · PM2</span></div>
-      <div class="cover-meta-item"><label>Fuso Horário</label><span>America/Recife</span></div>
+      <div class="cover-meta-item"><label>Versão</label><span>2.0</span></div>
+      <div class="cover-meta-item"><label>Bots Cobertos</label><span>4 (Secretaria, Loja, Comercial, Pré Vestibular)</span></div>
+      <div class="cover-meta-item"><label>Atualizado em</label><span>Março / 2026</span></div>
+      <div class="cover-meta-item"><label>Classificação</label><span>Interno — TI / Operações</span></div>
     </div>
   </div>
 
-  <!-- CONTEÚDO -->
   <div class="content">
 
     <!-- 1. VISÃO GERAL -->
     <div class="section">
       <div class="section-title">01 — Visão Geral</div>
 
-      <p>O sistema de chatbots da Plenus automatiza o atendimento via WhatsApp para múltiplos setores. Cada bot opera de forma <strong>totalmente independente</strong>, com sua própria sessão WhatsApp e arquivo de mensagens editável, gerenciados em conjunto pelo PM2.</p>
+      <p>O sistema consiste em <strong>4 chatbots independentes</strong> para WhatsApp, cada um atendendo um setor diferente da instituição. Todos rodam em paralelo via <strong>PM2</strong> no servidor, cada um vinculado a um número de WhatsApp exclusivo.</p>
 
       <div class="bots-grid">
         <div class="bot-card">
-          <span class="icon">📋</span>
-          <h4>Secretaria</h4>
-          <div class="session">sessao_secretaria</div>
-          <p>Matrículas, Boletim, Horários, Coordenações, Financeiro, Loja, Histórico e Comercial</p>
+          <div class="emoji">📋</div>
+          <div class="name">Bot Secretaria</div>
+          <div class="file">bot_secretaria.js</div>
+          <div class="desc">Matrícula, boletins, horários, coordenações, histórico escolar e acesso ao comercial.</div>
         </div>
         <div class="bot-card">
-          <span class="icon">👕</span>
-          <h4>Loja</h4>
-          <div class="session">sessao_loja</div>
-          <p>Fardamento, Livros, Horário, Pagamento e Listas de Materiais por segmento</p>
+          <div class="emoji">👕</div>
+          <div class="name">Bot Loja</div>
+          <div class="file">bot_loja.js</div>
+          <div class="desc">Fardamento, horário de funcionamento, pagamento e lista de materiais por série.</div>
         </div>
-        <div class="bot-card" style="border-style:dashed; opacity:0.6;">
-          <span class="icon">💼</span>
-          <h4>Comercial</h4>
-          <div class="session">sessao_comercial</div>
-          <p style="color:#aaa;"><em>Previsto para implementação futura</em></p>
+        <div class="bot-card">
+          <div class="emoji">🏫</div>
+          <div class="name">Bot Comercial</div>
+          <div class="file">bot_comercial.js</div>
+          <div class="desc">Matrículas (veterano/novato), horários, coordenações, financeiro, loja e valores.</div>
+        </div>
+        <div class="bot-card">
+          <div class="emoji">🎓</div>
+          <div class="name">Bot Pré Vestibular</div>
+          <div class="file">bot_prevestibular.js</div>
+          <div class="desc">SSA 1, SSA 2 e Pré Vestibular — horários, dias, professores, valores e matrícula.</div>
         </div>
       </div>
 
-      <div class="info-box blue">
-        <div class="icon-box">🗂️</div>
-        <div class="text">
-          <strong>Estrutura de arquivos por bot</strong>
-          <span>Cada bot possui: <code>bot_[setor].js</code> (lógica), <code>mensagens_[setor].json</code> (textos editáveis) e entradas no <code>ecosystem.config.js</code> (PM2).</span>
-        </div>
-      </div>
+      <p>Cada bot possui um arquivo <strong>JSON de mensagens</strong> correspondente. Todo texto enviado ao cliente pode ser editado nesses arquivos sem alterar o código.</p>
+
+      <table>
+        <thead><tr><th>Bot</th><th>Script</th><th>Mensagens</th><th>Sessão WhatsApp</th></tr></thead>
+        <tbody>
+          <tr><td>Secretaria</td><td><code>bot_secretaria.js</code></td><td><code>mensagens_secretaria.json</code></td><td><code>sessao_secretaria</code></td></tr>
+          <tr><td>Loja</td><td><code>bot_loja.js</code></td><td><code>mensagens_loja.json</code></td><td><code>sessao_loja</code></td></tr>
+          <tr><td>Comercial</td><td><code>bot_comercial.js</code></td><td><code>mensagens_comercial.json</code></td><td><code>sessao_comercial</code></td></tr>
+          <tr><td>Pré Vestibular</td><td><code>bot_prevestibular.js</code></td><td><code>mensagens_prevestibular.json</code></td><td><code>sessao_prevestibular</code></td></tr>
+        </tbody>
+      </table>
     </div>
 
     <div class="divider"></div>
@@ -417,9 +399,9 @@
 
       <h3>Instalação de dependências</h3>
 <pre><span class="comment"># Na pasta do projeto</span>
-<span class="cmd">npm install</span> whatsapp-web.js qrcode-terminal
+<span class="cmd">npm install</span>
 
-<span class="comment"># PM2 globalmente</span>
+<span class="comment"># PM2 globalmente (apenas uma vez no servidor)</span>
 <span class="cmd">npm install -g pm2</span></pre>
     </div>
 
@@ -429,26 +411,35 @@
     <div class="section">
       <div class="section-title">03 — Estrutura de Arquivos</div>
 
-<pre><span class="str">plenus-bots/</span>
-├── bot_secretaria.js          <span class="comment"># Lógica do bot da Secretaria</span>
-├── mensagens_secretaria.json  <span class="comment"># Textos da Secretaria (editável)</span>
-├── bot_loja.js                <span class="comment"># Lógica do bot da Loja</span>
-├── mensagens_loja.json        <span class="comment"># Textos da Loja (editável)</span>
-├── ecosystem.config.js        <span class="comment"># Configuração PM2</span>
+<pre><span class="str">plenus-chatbot/</span>
+├── bot_secretaria.js           <span class="comment"># Lógica do bot da Secretaria</span>
+├── mensagens_secretaria.json   <span class="comment"># Textos da Secretaria (editável)</span>
+├── bot_loja.js                 <span class="comment"># Lógica do bot da Loja</span>
+├── mensagens_loja.json         <span class="comment"># Textos da Loja (editável)</span>
+├── bot_comercial.js            <span class="comment"># Lógica do bot Comercial</span>
+├── mensagens_comercial.json    <span class="comment"># Textos do Comercial (editável)</span>
+├── bot_prevestibular.js        <span class="comment"># Lógica do bot Pré Vestibular</span>
+├── mensagens_prevestibular.json <span class="comment"># Textos do Pré Vestibular (editável)</span>
+├── ecosystem.config.js         <span class="comment"># Configuração PM2 (todos os bots)</span>
+├── package.json
 ├── logs/
-│   ├── secretaria-out.log
-│   ├── secretaria-err.log
-│   ├── loja-out.log
-│   └── loja-err.log
-└── .wwebjs_auth/              <span class="comment"># Sessões salvas (gerado automaticamente)</span>
-    ├── session-sessao_secretaria/
-    └── session-sessao_loja/</pre>
+│   ├── secretaria-out.log / secretaria-err.log
+│   ├── loja-out.log      / loja-err.log
+│   ├── comercial-out.log / comercial-err.log
+│   └── prevestibular-out.log / prevestibular-err.log
+├── .wwebjs_auth/               <span class="comment"># Sessões salvas — NÃO DELETAR</span>
+│   ├── session-sessao_secretaria/
+│   ├── session-sessao_loja/
+│   ├── session-sessao_comercial/
+│   └── session-sessao_prevestibular/
+└── DOCUMENTAÇÃO/
+    └── documentacao_bots_plenus.html</pre>
 
       <div class="info-box orange">
         <div class="icon-box">⚠️</div>
         <div class="text">
           <strong>Não exclua a pasta <code>.wwebjs_auth/</code></strong>
-          <span>Ela armazena a sessão autenticada de cada bot. Se deletada, será necessário escanear o QR Code novamente para cada bot.</span>
+          <span>Ela armazena a sessão autenticada de cada bot. Se deletada, será necessário escanear o QR Code novamente para todos os bots afetados.</span>
         </div>
       </div>
     </div>
@@ -459,41 +450,45 @@
     <div class="section">
       <div class="section-title">04 — Inicialização dos Bots</div>
 
-      <h3>Primeira execução</h3>
+      <h3>Primeira execução (autenticação via QR Code)</h3>
       <p>Na primeira vez, cada bot precisa ser autenticado escaneando o QR Code pelo WhatsApp do número correspondente.</p>
 
-<pre><span class="comment"># Inicie os bots via PM2</span>
+<pre><span class="comment"># Inicie todos os bots via PM2</span>
 <span class="cmd">pm2 start</span> ecosystem.config.js
 
-<span class="comment"># Acompanhe os logs para escanear o QR Code da Secretaria</span>
+<span class="comment"># Acompanhe os logs de cada bot para escanear o QR Code</span>
 <span class="cmd">pm2 logs</span> secretaria
-
-<span class="comment"># Em outro terminal, acompanhe o QR Code da Loja</span>
-<span class="cmd">pm2 logs</span> loja</pre>
+<span class="cmd">pm2 logs</span> loja
+<span class="cmd">pm2 logs</span> comercial
+<span class="cmd">pm2 logs</span> prevestibular</pre>
 
       <div class="flow">
         <div class="flow-step">
           <div class="flow-line"><div class="flow-dot">1</div><div class="flow-connector"></div></div>
-          <div class="flow-body"><strong>pm2 start ecosystem.config.js</strong><p>PM2 inicializa os processos definidos no arquivo.</p></div>
+          <div class="flow-body"><strong>pm2 start ecosystem.config.js</strong><p>PM2 inicializa os 4 processos definidos no arquivo de configuração.</p></div>
         </div>
         <div class="flow-step">
           <div class="flow-line"><div class="flow-dot">2</div><div class="flow-connector"></div></div>
-          <div class="flow-body"><strong>QR Code aparece no log</strong><p>Execute <code>pm2 logs [nome]</code> para visualizar o QR Code no terminal.</p></div>
+          <div class="flow-body"><strong>QR Code aparece no log</strong><p>Execute <code>pm2 logs [nome]</code> para visualizar o QR Code no terminal de cada bot.</p></div>
         </div>
         <div class="flow-step">
           <div class="flow-line"><div class="flow-dot orange">3</div><div class="flow-connector"></div></div>
-          <div class="flow-body"><strong>Escaneie com o WhatsApp correto</strong><p>Abra o WhatsApp do número do setor → Dispositivos Conectados → Conectar.</p></div>
+          <div class="flow-body"><strong>Escaneie com o WhatsApp correto</strong><p>Abra o WhatsApp do número do setor → Dispositivos Conectados → Conectar dispositivo.</p></div>
         </div>
         <div class="flow-step">
           <div class="flow-line"><div class="flow-dot green">4</div></div>
-          <div class="flow-body"><strong>✅ Chatbot Online!</strong><p>O log exibirá esta mensagem quando a autenticação for concluída.</p></div>
+          <div class="flow-body"><strong>✅ Chatbot Online!</strong><p>O log exibirá esta mensagem quando a autenticação for concluída. Repita para cada bot.</p></div>
         </div>
       </div>
 
-      <h3>Configurar inicialização automática (boot)</h3>
-<pre><span class="cmd">pm2 save</span>          <span class="comment"># salva o estado atual</span>
-<span class="cmd">pm2 startup</span>       <span class="comment"># gera o comando para habilitar no boot</span>
-<span class="comment"># Execute o comando gerado pelo pm2 startup (começa com "sudo env...")</span></pre>
+      <h3>Configurar inicialização automática (boot do servidor)</h3>
+<pre><span class="cmd">pm2 save</span>     <span class="comment"># salva o estado atual dos processos</span>
+<span class="cmd">pm2 startup</span>  <span class="comment"># gera o comando para habilitar no boot</span>
+<span class="comment"># Execute o comando gerado pelo pm2 startup</span></pre>
+
+      <h3>Iniciar apenas um bot específico</h3>
+<pre><span class="cmd">pm2 start</span> ecosystem.config.js <span class="comment">--only prevestibular</span>
+<span class="cmd">pm2 start</span> ecosystem.config.js <span class="comment">--only comercial</span></pre>
     </div>
 
     <div class="divider"></div>
@@ -507,74 +502,115 @@
         <tbody>
           <tr><td><code>pm2 list</code></td><td>Lista todos os bots com status, CPU e memória</td></tr>
           <tr><td><code>pm2 monit</code></td><td>Painel de monitoramento em tempo real</td></tr>
-          <tr><td><code>pm2 logs secretaria</code></td><td>Logs em tempo real da Secretaria</td></tr>
-          <tr><td><code>pm2 logs loja</code></td><td>Logs em tempo real da Loja</td></tr>
-          <tr><td><code>pm2 logs secretaria --lines 50</code></td><td>Últimas 50 linhas de log</td></tr>
+          <tr><td><code>pm2 logs secretaria</code></td><td>Logs em tempo real — Secretaria</td></tr>
+          <tr><td><code>pm2 logs loja</code></td><td>Logs em tempo real — Loja</td></tr>
+          <tr><td><code>pm2 logs comercial</code></td><td>Logs em tempo real — Comercial</td></tr>
+          <tr><td><code>pm2 logs prevestibular</code></td><td>Logs em tempo real — Pré Vestibular</td></tr>
+          <tr><td><code>pm2 logs [nome] --lines 50</code></td><td>Últimas 50 linhas de log de um bot</td></tr>
           <tr><td><code>pm2 restart secretaria</code></td><td>Reinicia somente a Secretaria</td></tr>
           <tr><td><code>pm2 restart loja</code></td><td>Reinicia somente a Loja</td></tr>
+          <tr><td><code>pm2 restart comercial</code></td><td>Reinicia somente o Comercial</td></tr>
+          <tr><td><code>pm2 restart prevestibular</code></td><td>Reinicia somente o Pré Vestibular</td></tr>
           <tr><td><code>pm2 restart all</code></td><td>Reinicia todos os bots</td></tr>
-          <tr><td><code>pm2 stop secretaria</code></td><td>Para somente a Secretaria</td></tr>
           <tr><td><code>pm2 stop all</code></td><td>Para todos os bots</td></tr>
           <tr><td><code>pm2 delete all</code></td><td>Remove todos os processos do PM2</td></tr>
           <tr><td><code>pm2 flush</code></td><td>Limpa todos os arquivos de log</td></tr>
         </tbody>
       </table>
+
+      <div class="info-box blue">
+        <div class="icon-box">💡</div>
+        <div class="text">
+          <strong>Após editar um arquivo JSON de mensagens, reinicie o bot correspondente</strong>
+          <span>Os arquivos JSON são carregados na inicialização. Qualquer edição só tem efeito após reiniciar o processo com <code>pm2 restart [nome]</code>.</span>
+        </div>
+      </div>
     </div>
 
     <div class="divider"></div>
 
-    <!-- 6. MENUS -->
+    <!-- 6. FLUXO DE MENUS -->
     <div class="section">
       <div class="section-title">06 — Fluxo de Menus</div>
 
       <h2>Bot da Secretaria</h2>
       <div class="menu-tree">
         <div class="root">📋 Menu Principal — Secretaria</div>
-        <div class="lvl1"><span class="key">1</span> → Matrícula</div>
-        <div class="lvl1"><span class="key">2</span> → Boletim (link Portal do Aluno)</div>
-        <div class="lvl1"><span class="key">3</span> → Horário</div>
-        <div class="lvl1"><span class="key">4</span> → Coordenações (números por segmento)</div>
-        <div class="lvl1"><span class="key">5</span> → Financeiro (número de contato)</div>
-        <div class="lvl1"><span class="key">6</span> → Loja (número de contato)</div>
-        <div class="lvl1"><span class="key">7</span> → Histórico Escolar (documentos + Pix)</div>
-        <div class="lvl1"><span class="key">8</span> → <strong>Submenu Comercial</strong></div>
-        <div class="lvl2"><span class="key">1</span> → Contato Comercial</div>
-        <div class="lvl2"><span class="key">2</span> → Valores e Investimento</div>
-        <div class="lvl1"><span class="key">falar com atendente</span> → <span class="desc">pausa o bot por 1h</span></div>
+        <div class="lvl1"><span class="key">1</span> Matrícula</div>
+        <div class="lvl1"><span class="key">2</span> Boletim (link Portal do Aluno)</div>
+        <div class="lvl1"><span class="key">3</span> Horário</div>
+        <div class="lvl1"><span class="key">4</span> Coordenações (números por segmento)</div>
+        <div class="lvl1"><span class="key">5</span> Financeiro (número de contato)</div>
+        <div class="lvl1"><span class="key">6</span> Loja (número de contato)</div>
+        <div class="lvl1"><span class="key">7</span> Histórico Escolar</div>
+        <div class="lvl1"><span class="key">8</span> <strong>Submenu Comercial</strong></div>
+        <div class="lvl2"><span class="key">1</span> Contato Comercial</div>
+        <div class="lvl2"><span class="key">2</span> Valores e Investimento</div>
+        <div class="lvl1"><span class="key orange">falar com atendente</span> <span class="desc">→ pausa o bot por 1h</span></div>
       </div>
 
       <h2>Bot da Loja</h2>
       <div class="menu-tree">
         <div class="root">👕 Menu Principal — Loja</div>
-        <div class="lvl1"><span class="key">1</span> → Fardamento</div>
-        <div class="lvl1"><span class="key">2</span> → Livros</div>
-        <div class="lvl1"><span class="key">3</span> → Horário de Funcionamento</div>
-        <div class="lvl1"><span class="key">4</span> → Formas de Pagamento</div>
-        <div class="lvl1"><span class="key">5</span> → <strong>Submenu Lista de Materiais</strong></div>
-        <div class="lvl2"><span class="key">1</span> → Infantil</div>
-        <div class="lvl2"><span class="key">2</span> → Ensino Fundamental I</div>
-        <div class="lvl2"><span class="key">3</span> → Ensino Fundamental II</div>
-        <div class="lvl2"><span class="key">4</span> → Ensino Médio</div>
-        <div class="lvl1"><span class="key">falar com atendente</span> → <span class="desc">pausa o bot por 1h</span></div>
+        <div class="lvl1"><span class="key">1</span> Fardamento</div>
+        <div class="lvl1"><span class="key">2</span> Horário de Funcionamento</div>
+        <div class="lvl1"><span class="key">3</span> Formas de Pagamento</div>
+        <div class="lvl1"><span class="key">4</span> <strong>Lista de Materiais</strong></div>
+        <div class="lvl2"><span class="key">1</span> Infantil → Maternal I / II · Pré I / II</div>
+        <div class="lvl2"><span class="key">2</span> Ensino Fundamental I → 1º ao 5º ano</div>
+        <div class="lvl2"><span class="key">3</span> Ensino Fundamental II → 6º ao 9º ano</div>
+        <div class="lvl2"><span class="key">4</span> Ensino Médio → 1ª a 3ª série</div>
+        <div class="lvl1"><span class="key orange">falar com atendente</span> <span class="desc">→ pausa o bot por 1h</span></div>
       </div>
 
-      <h3>Palavras-chave reconhecidas</h3>
-      <p>Além dos números, os bots reconhecem palavras-chave em texto livre:</p>
+      <h2>Bot Comercial</h2>
+      <div class="menu-tree">
+        <div class="root">🏫 Menu Principal — Comercial</div>
+        <div class="lvl1"><span class="key">1</span> <strong>Matrícula</strong></div>
+        <div class="lvl2"><span class="key">1</span> Aluno Veterano → link de rematrícula</div>
+        <div class="lvl2"><span class="key">2</span> Aluno Novato</div>
+        <div class="lvl3"><span class="key">1</span> Infantil / 1º ano → lista de documentos</div>
+        <div class="lvl3"><span class="key">2</span> 2º Fund. ao 3º Médio → link teste de admissão</div>
+        <div class="lvl1"><span class="key">2</span> Horários</div>
+        <div class="lvl1"><span class="key">3</span> Coordenações</div>
+        <div class="lvl1"><span class="key">4</span> Financeiro</div>
+        <div class="lvl1"><span class="key">5</span> Loja</div>
+        <div class="lvl1"><span class="key">6</span> Valores</div>
+        <div class="lvl1"><span class="key">7</span> Secretaria</div>
+        <div class="lvl1"><span class="key orange">falar com atendente</span> <span class="desc">→ pausa o bot por 1h</span></div>
+      </div>
+
+      <h2>Bot Pré Vestibular</h2>
+      <p>Qualquer mensagem enviada sem estado ativo exibe o menu principal automaticamente.</p>
+      <div class="menu-tree">
+        <div class="root">🎓 Menu Principal — Pré Vestibular</div>
+        <div class="lvl1"><span class="key">1</span> <strong>SSA 1</strong></div>
+        <div class="lvl2"><span class="key">1</span> Horários</div>
+        <div class="lvl2"><span class="key">2</span> Dias de Aula</div>
+        <div class="lvl2"><span class="key">3</span> Professores</div>
+        <div class="lvl2"><span class="key">4</span> Valores</div>
+        <div class="lvl2"><span class="key">5</span> Matrícula → mensagem + aciona atendente</div>
+        <div class="lvl1"><span class="key">2</span> <strong>SSA 2</strong> <span class="desc">(mesma estrutura do SSA 1)</span></div>
+        <div class="lvl1"><span class="key">3</span> <strong>Pré Vestibular</strong></div>
+        <div class="lvl2"><span class="key">1</span> Horários (manhã + contraturno)</div>
+        <div class="lvl2"><span class="key">2</span> Dias de Aula</div>
+        <div class="lvl2"><span class="key">3</span> Professores</div>
+        <div class="lvl2"><span class="key">4</span> Valores</div>
+        <div class="lvl2"><span class="key">5</span> Matrícula → mensagem + aciona atendente</div>
+        <div class="lvl1"><span class="key orange">falar com atendente</span> <span class="desc">→ pausa o bot por 1h</span></div>
+      </div>
+
+      <h3>Palavras-chave reconhecidas — Secretaria e Comercial</h3>
       <table>
-        <thead><tr><th>Bot</th><th>Gatilhos aceitos</th><th>Ação</th></tr></thead>
+        <thead><tr><th>Gatilhos</th><th>Ação</th></tr></thead>
         <tbody>
-          <tr><td>Ambos</td><td><code>menu</code>, <code>oi</code>, <code>olá</code>, <code>bom dia</code>, <code>boa tarde</code>, <code>boa noite</code></td><td>Exibe menu principal</td></tr>
-          <tr><td>Secretaria</td><td><code>matrícula</code>, <code>matricula</code>, <code>inscrição</code>, <code>vaga</code></td><td>Informações de matrícula</td></tr>
-          <tr><td>Secretaria</td><td><code>boletim</code>, <code>nota</code>, <code>desempenho</code></td><td>Link do Portal do Aluno</td></tr>
-          <tr><td>Secretaria</td><td><code>horário</code>, <code>horario</code>, <code>aula</code>, <code>calendário</code></td><td>Horários</td></tr>
-          <tr><td>Secretaria</td><td><code>coordenações</code>, <code>coordenação</code></td><td>Lista de coordenadores</td></tr>
-          <tr><td>Secretaria</td><td><code>financeiro</code>, <code>pagamento</code>, <code>mensalidade</code>, <code>boleto</code></td><td>Contato financeiro</td></tr>
-          <tr><td>Secretaria</td><td><code>loja</code>, <code>fardamento</code>, <code>livros</code></td><td>Contato da loja</td></tr>
-          <tr><td>Secretaria</td><td><code>historico</code>, <code>documentos</code></td><td>Histórico escolar</td></tr>
-          <tr><td>Loja</td><td><code>fardamento</code>, <code>uniforme</code>, <code>roupa</code>, <code>camisa</code></td><td>Fardamento</td></tr>
-          <tr><td>Loja</td><td><code>livros</code>, <code>livro</code>, <code>apostila</code></td><td>Livros</td></tr>
-          <tr><td>Loja</td><td><code>materiais</code>, <code>lista</code></td><td>Submenu de materiais</td></tr>
-          <tr><td>Ambos</td><td><code>#voltar</code></td><td>Reativa o bot após pausa humana</td></tr>
+          <tr><td><code>menu</code>, <code>oi</code>, <code>olá</code>, <code>bom dia</code>, <code>boa tarde</code>, <code>boa noite</code></td><td>Exibe menu principal</td></tr>
+          <tr><td><code>matrícula</code>, <code>matricula</code>, <code>inscrição</code>, <code>vaga</code></td><td>Opção de matrícula</td></tr>
+          <tr><td><code>horário</code>, <code>horario</code>, <code>aula</code>, <code>calendário</code></td><td>Horários</td></tr>
+          <tr><td><code>coordenações</code>, <code>coordenação</code></td><td>Lista de coordenadores</td></tr>
+          <tr><td><code>financeiro</code>, <code>pagamento</code>, <code>mensalidade</code>, <code>boleto</code></td><td>Contato financeiro</td></tr>
+          <tr><td><code>loja</code>, <code>fardamento</code>, <code>livros</code></td><td>Contato da loja</td></tr>
+          <tr><td><code>#voltar</code></td><td>Reativa o bot após pausa humana por chat</td></tr>
         </tbody>
       </table>
     </div>
@@ -583,11 +619,10 @@
 
     <!-- 7. ATENDIMENTO HUMANO -->
     <div class="section">
-      <div class="section-title">07 — Atendimento Humano (Pausa do Bot)</div>
+      <div class="section-title">07 — Atendimento Humano</div>
 
-      <p>O sistema detecta automaticamente quando um atendente humano entra na conversa e pausa o bot para aquele contato específico.</p>
-
-      <h3>Formas de acionar a pausa</h3>
+      <h2>Pausa por conversa individual</h2>
+      <p>O sistema detecta automaticamente quando um atendente humano entra na conversa e pausa o bot <strong>apenas para aquele contato</strong> por 1 hora.</p>
 
       <div class="info-box green">
         <div class="icon-box">💬</div>
@@ -605,7 +640,7 @@
         </div>
       </div>
 
-      <h3>Reativar o bot</h3>
+      <h3>Reativar o bot para um chat específico</h3>
       <table>
         <thead><tr><th>Método</th><th>Quem executa</th><th>Como</th></tr></thead>
         <tbody>
@@ -617,51 +652,73 @@
       <div class="info-box orange">
         <div class="icon-box">⚠️</div>
         <div class="text">
-          <strong>A pausa é por conversa individual, não global</strong>
+          <strong>A pausa por chat é individual, não global</strong>
           <span>Pausar um chat não afeta os demais atendimentos. Cada contato tem seu estado independente.</span>
         </div>
       </div>
+
+      <h2>Desativação global do bot <span class="badge-new">NOVO</span></h2>
+      <p>Quando o número do WhatsApp precisa ser usado para enviar mensagens a contatos que também possuem bots automáticos, use os comandos de desativação global para evitar loops de respostas entre bots.</p>
+
+      <div class="info-box red">
+        <div class="icon-box">🔴</div>
+        <div class="text">
+          <strong>Comando <code>#desativar</code> — digitar no WhatsApp pelo celular do atendente</strong>
+          <span>O bot para de responder <em>todas</em> as mensagens recebidas imediatamente. O PM2 continua rodando normalmente; apenas as respostas automáticas ficam suspensas.</span>
+        </div>
+      </div>
+
+      <div class="info-box green">
+        <div class="icon-box">🟢</div>
+        <div class="text">
+          <strong>Comando <code>#ativar</code> — para reativar o bot</strong>
+          <span>O bot volta a responder normalmente. Pode ser digitado em qualquer conversa aberta no WhatsApp.</span>
+        </div>
+      </div>
+
+      <div class="info-box blue">
+        <div class="icon-box">💡</div>
+        <div class="text">
+          <strong>O comando funciona em qualquer conversa aberta</strong>
+          <span>Não importa em qual chat você digitar <code>#desativar</code> ou <code>#ativar</code> — o efeito é imediato e global para aquele bot. Se reiniciar o bot via PM2, ele volta automaticamente como ativado.</span>
+        </div>
+      </div>
+
+      <table>
+        <thead><tr><th>Comando</th><th>Efeito</th><th>Duração</th></tr></thead>
+        <tbody>
+          <tr><td><code>#desativar</code></td><td>Suspende todas as respostas automáticas do bot</td><td>Até digitar <code>#ativar</code> ou reiniciar via PM2</td></tr>
+          <tr><td><code>#ativar</code></td><td>Reativa as respostas automáticas</td><td>Permanente até novo comando</td></tr>
+          <tr><td><code>#voltar</code></td><td>Reativa o bot apenas no chat onde foi digitado</td><td>Permanente para aquele chat</td></tr>
+        </tbody>
+      </table>
     </div>
 
     <div class="divider"></div>
 
-    <!-- 8. HORÁRIOS -->
+    <!-- 8. CONTROLE DE HORÁRIO -->
     <div class="section">
       <div class="section-title">08 — Controle de Horário</div>
 
       <table>
         <thead><tr><th>Situação</th><th>Resposta do Bot</th><th>Ação</th></tr></thead>
         <tbody>
-          <tr>
-            <td>Sábado ou Domingo</td>
-            <td>Mensagem "fora_semana"</td>
-            <td>Informa que não há atendimento e encerra</td>
-          </tr>
-          <tr>
-            <td>Seg–Sex antes das 08:00</td>
-            <td>Mensagem "fora_horario"</td>
-            <td>Informa horário de atendimento e encerra</td>
-          </tr>
-          <tr>
-            <td>Seg–Sex após as 18:00</td>
-            <td>Mensagem "fora_horario"</td>
-            <td>Informa horário de atendimento e encerra</td>
-          </tr>
-          <tr>
-            <td>Seg–Sex, 08:00–18:00</td>
-            <td>—</td>
-            <td>Atendimento normal pelo bot</td>
-          </tr>
+          <tr><td>Sábado ou Domingo</td><td>Mensagem "fora_semana"</td><td>Informa que não há atendimento e encerra</td></tr>
+          <tr><td>Seg–Sex antes das 08:00</td><td>Mensagem "fora_horario"</td><td>Informa horário de atendimento e encerra</td></tr>
+          <tr><td>Seg–Sex após as 18:00</td><td>Mensagem "fora_horario"</td><td>Informa horário de atendimento e encerra</td></tr>
+          <tr><td>Seg–Sex, 08:00–18:00</td><td>—</td><td>Atendimento normal pelo bot</td></tr>
         </tbody>
       </table>
 
       <div class="info-box blue">
         <div class="icon-box">🕐</div>
         <div class="text">
-          <strong>Fuso horário configurado: America/Recife (BRT, UTC−3)</strong>
-          <span>Configurado no <code>ecosystem.config.js</code> via variável de ambiente <code>TZ</code>. Todos os bots usam este fuso automaticamente.</span>
+          <strong>Fuso horário: America/Recife (BRT, UTC−3)</strong>
+          <span>Configurado no <code>ecosystem.config.js</code> via <code>TZ: "America/Recife"</code>. Todos os bots usam este fuso automaticamente.</span>
         </div>
       </div>
+
+      <p>Para alterar o horário de atendimento, edite as condições <code>horaAtual &lt; 8</code> e <code>horaAtual &gt;= 18</code> no arquivo <code>.js</code> de cada bot desejado e reinicie via PM2.</p>
     </div>
 
     <div class="divider"></div>
@@ -676,24 +733,35 @@
         <div class="icon-box">🚫</div>
         <div class="text">
           <strong>Nunca altere as chaves (keys) do JSON</strong>
-          <span>Mude apenas os valores. Por exemplo: <code>"matricula": "<strong>seu novo texto aqui</strong>"</code>. Alterar a chave <code>"matricula"</code> quebrará o bot.</span>
+          <span>Mude apenas os valores. Por exemplo: <code>"horario": "<strong>seu novo texto aqui</strong>"</code>. Alterar a chave quebrará o bot.</span>
         </div>
       </div>
 
-      <h3>Formatação WhatsApp no JSON</h3>
+      <h3>Formatação WhatsApp dentro do JSON</h3>
       <table>
         <thead><tr><th>Efeito</th><th>Sintaxe</th><th>Exemplo</th></tr></thead>
         <tbody>
-          <tr><td><strong>Negrito</strong></td><td><code>*texto*</code></td><td><code>*Matrícula Aberta*</code></td></tr>
+          <tr><td><strong>Negrito</strong></td><td><code>*texto*</code></td><td><code>*Horário de Atendimento*</code></td></tr>
           <tr><td><em>Itálico</em></td><td><code>_texto_</code></td><td><code>_em breve_</code></td></tr>
           <tr><td>~~Tachado~~</td><td><code>~texto~</code></td><td><code>~cancelado~</code></td></tr>
           <tr><td>Quebra de linha</td><td><code>\n</code></td><td><code>"Linha 1\nLinha 2"</code></td></tr>
-          <tr><td>Variável saudação</td><td><code>{saudacao}</code></td><td>Substituída por Bom dia/Boa tarde/Boa noite</td></tr>
+          <tr><td>Variável saudação</td><td><code>{saudacao}</code></td><td>Substituída por "Bom dia", "Boa tarde" ou "Boa noite"</td></tr>
         </tbody>
       </table>
 
-      <h3>Após editar o JSON, reinicie o bot</h3>
-<pre><span class="cmd">pm2 restart</span> secretaria   <span class="comment"># ou: pm2 restart loja</span></pre>
+      <h3>Após editar o JSON, reinicie o bot correspondente</h3>
+<pre><span class="cmd">pm2 restart</span> secretaria
+<span class="cmd">pm2 restart</span> loja
+<span class="cmd">pm2 restart</span> comercial
+<span class="cmd">pm2 restart</span> prevestibular</pre>
+
+      <div class="info-box orange">
+        <div class="icon-box">✅</div>
+        <div class="text">
+          <strong>Valide o JSON antes de reiniciar</strong>
+          <span>Acesse <strong>jsonlint.com</strong>, cole o conteúdo do arquivo e verifique se está válido. Um erro de vírgula ou aspas impede o bot de iniciar.</span>
+        </div>
+      </div>
     </div>
 
     <div class="divider"></div>
@@ -706,9 +774,9 @@
         <thead><tr><th>Problema</th><th>Causa Provável</th><th>Solução</th></tr></thead>
         <tbody>
           <tr>
-            <td>Bot não responde</td>
-            <td>Processo parado ou sessão desconectada</td>
-            <td><code>pm2 list</code> para verificar status → <code>pm2 restart [nome]</code></td>
+            <td>Bot não responde nenhuma mensagem</td>
+            <td>Processo parado, sessão desconectada ou bot desativado via <code>#desativar</code></td>
+            <td><code>pm2 list</code> para verificar status. Se ativo, digitar <code>#ativar</code> no WhatsApp.</td>
           </tr>
           <tr>
             <td>QR Code solicitado novamente</td>
@@ -718,22 +786,27 @@
           <tr>
             <td>Mensagem errada sendo enviada</td>
             <td>Erro de edição no JSON</td>
-            <td>Verificar JSON com um validador online (ex: jsonlint.com) → reiniciar</td>
+            <td>Verificar JSON com jsonlint.com → reiniciar</td>
           </tr>
           <tr>
             <td>Bot responde fora do horário</td>
-            <td>Fuso horário incorreto no servidor</td>
+            <td>Fuso horário incorreto</td>
             <td>Confirmar <code>TZ: "America/Recife"</code> no <code>ecosystem.config.js</code></td>
           </tr>
           <tr>
             <td>Bot não pausa para atendente</td>
             <td>Resposta do atendente começa com emoji do bot</td>
-            <td>Verificar lista <code>emojisBot</code> no arquivo <code>.js</code> do setor</td>
+            <td>Evitar usar emojis listados em <code>emojisBot</code> no início das mensagens</td>
+          </tr>
+          <tr>
+            <td>Bot fica em loop com outro bot</td>
+            <td>Dois números com bots ativos trocando mensagens</td>
+            <td>Digitar <code>#desativar</code> no WhatsApp do número afetado; reativar com <code>#ativar</code> após</td>
           </tr>
           <tr>
             <td>Alto consumo de memória</td>
-            <td>Acúmulo de sessões pausadas</td>
-            <td><code>pm2 restart [nome]</code> — o mapa de pausas é zerado</td>
+            <td>Acúmulo de sessões pausadas em memória</td>
+            <td><code>pm2 restart [nome]</code> — o mapa de estados é zerado</td>
           </tr>
           <tr>
             <td>Erro de JSON inválido ao iniciar</td>
@@ -744,50 +817,49 @@
       </table>
 
       <h3>Ver erros críticos</h3>
-<pre><span class="cmd">pm2 logs</span> secretaria <span class="comment">--err</span>   <span class="comment"># somente erros da Secretaria</span>
-<span class="cmd">pm2 logs</span> loja <span class="comment">--err</span>        <span class="comment"># somente erros da Loja</span>
-<span class="comment"># ou consulte diretamente os arquivos:</span>
-cat logs/secretaria-err.log
-cat logs/loja-err.log</pre>
+<pre><span class="cmd">pm2 logs</span> secretaria   <span class="comment">--err</span>
+<span class="cmd">pm2 logs</span> loja          <span class="comment">--err</span>
+<span class="cmd">pm2 logs</span> comercial     <span class="comment">--err</span>
+<span class="cmd">pm2 logs</span> prevestibular <span class="comment">--err</span></pre>
     </div>
 
     <div class="divider"></div>
 
-    <!-- 11. ADICIONAR NOVO BOT -->
+    <!-- 11. ADICIONANDO NOVO BOT -->
     <div class="section">
       <div class="section-title">11 — Adicionando um Novo Bot</div>
 
-      <p>Para criar um bot para um novo setor (ex: Comercial), siga os passos abaixo:</p>
+      <p>Para criar um bot para um novo setor, siga os passos abaixo:</p>
 
       <div class="flow">
         <div class="flow-step">
           <div class="flow-line"><div class="flow-dot">1</div><div class="flow-connector"></div></div>
-          <div class="flow-body"><strong>Copie os arquivos base</strong><p>Duplique <code>bot_loja.js</code> → <code>bot_comercial.js</code> e <code>mensagens_loja.json</code> → <code>mensagens_comercial.json</code></p></div>
+          <div class="flow-body"><strong>Copie os arquivos base</strong><p>Duplique <code>bot_comercial.js</code> → <code>bot_[setor].js</code> e <code>mensagens_comercial.json</code> → <code>mensagens_[setor].json</code></p></div>
         </div>
         <div class="flow-step">
           <div class="flow-line"><div class="flow-dot">2</div><div class="flow-connector"></div></div>
-          <div class="flow-body"><strong>Edite o novo bot</strong><p>No <code>bot_comercial.js</code>, altere: <code>SETOR = "COMERCIAL"</code>, <code>clientId: "sessao_comercial"</code> e atualize os <code>mensagensCustomizadas</code>.</p></div>
+          <div class="flow-body"><strong>Edite o novo bot</strong><p>Altere: <code>SETOR = "NOME DO SETOR"</code> e <code>clientId: "sessao_[setor]"</code>. Atualize os gatilhos em <code>mensagensCustomizadas</code>.</p></div>
         </div>
         <div class="flow-step">
           <div class="flow-line"><div class="flow-dot">3</div><div class="flow-connector"></div></div>
-          <div class="flow-body"><strong>Edite as mensagens</strong><p>No <code>mensagens_comercial.json</code>, atualize todos os textos para o novo setor.</p></div>
+          <div class="flow-body"><strong>Edite as mensagens</strong><p>No <code>mensagens_[setor].json</code>, atualize todos os textos. Mantenha as chaves inalteradas.</p></div>
         </div>
         <div class="flow-step">
           <div class="flow-line"><div class="flow-dot orange">4</div><div class="flow-connector"></div></div>
-          <div class="flow-body"><strong>Adicione ao ecosystem.config.js</strong><p>Copie o bloco de configuração de um bot existente, altere <code>name</code> e <code>script</code> para o novo setor.</p></div>
+          <div class="flow-body"><strong>Adicione ao ecosystem.config.js</strong><p>Copie um bloco existente, altere <code>name</code>, <code>script</code> e os caminhos dos arquivos de log.</p></div>
         </div>
         <div class="flow-step">
           <div class="flow-line"><div class="flow-dot green">5</div></div>
-          <div class="flow-body"><strong>Inicie e autentique</strong><p><code>pm2 restart ecosystem.config.js</code> → <code>pm2 logs comercial</code> → escanear QR Code.</p></div>
+          <div class="flow-body"><strong>Inicie e autentique</strong><p><code>pm2 start ecosystem.config.js --only [nome]</code> → <code>pm2 logs [nome]</code> → escanear QR Code.</p></div>
         </div>
       </div>
     </div>
 
     <div class="divider"></div>
 
-    <!-- 12. LIMITES E BOAS PRÁTICAS -->
+    <!-- 12. BOAS PRÁTICAS -->
     <div class="section">
-      <div class="section-title">12 — Limites e Boas Práticas</div>
+      <div class="section-title">12 — Boas Práticas</div>
 
       <div class="info-box orange">
         <div class="icon-box">📌</div>
@@ -801,7 +873,7 @@ cat logs/loja-err.log</pre>
         <div class="icon-box">💾</div>
         <div class="text">
           <strong>Faça backup regular da pasta <code>.wwebjs_auth/</code></strong>
-          <span>Esta pasta contém as sessões autenticadas. Perder esses arquivos exige nova autenticação via QR Code.</span>
+          <span>Esta pasta contém as sessões autenticadas. Perder esses arquivos exige nova autenticação via QR Code para todos os bots.</span>
         </div>
       </div>
 
@@ -809,15 +881,23 @@ cat logs/loja-err.log</pre>
         <div class="icon-box">✅</div>
         <div class="text">
           <strong>Valide o JSON antes de reiniciar o bot</strong>
-          <span>Use <strong>jsonlint.com</strong> para verificar se o arquivo de mensagens está correto após edição, evitando que o bot quebre.</span>
+          <span>Use <strong>jsonlint.com</strong> para verificar se o arquivo de mensagens está correto após cada edição.</span>
         </div>
       </div>
 
       <div class="info-box red">
         <div class="icon-box">🚫</div>
         <div class="text">
-          <strong>Não use o número do bot em grupos</strong>
+          <strong>Não use o número do bot em grupos ativos</strong>
           <span>O código ignora mensagens de grupos (<code>@g.us</code>), mas participar de muitos grupos pode causar banimento do número pela Meta.</span>
+        </div>
+      </div>
+
+      <div class="info-box orange">
+        <div class="icon-box">🔄</div>
+        <div class="text">
+          <strong>Use <code>#desativar</code> ao contatar outros bots</strong>
+          <span>Sempre que precisar enviar mensagens para contatos com bots automáticos, desative o bot do número envolvido para evitar loops infinitos de respostas.</span>
         </div>
       </div>
     </div>
@@ -826,7 +906,7 @@ cat logs/loja-err.log</pre>
 
   <!-- FOOTER -->
   <div class="footer">
-    <strong>Plenus 🅿️🧡 — Documentação de Operação de Chatbots WhatsApp</strong> · v1.0 · Uso Interno
+    <strong>Plenus 🅿️🧡 — Documentação de Operação de Chatbots WhatsApp</strong> · v2.0 · Março 2026 · Uso Interno
   </div>
 
 </div>
